@@ -1,4 +1,7 @@
 payload:
     - +.ubuntu.com
-    - +.xifanacg.com
+    - +.xifanacg.com # kazumi 规则
+    - +.xboxlive.com.edgesuite.net # Microsoft
+    - +.microsoft.com.edgesuite.net # Microsoft
+    - +.microsoft.map.fastly.net # Microsoft
     
