@@ -4,4 +4,4 @@ payload:
     - +.xboxlive.com.edgesuite.net # Microsoft
     - +.microsoft.com.edgesuite.net # Microsoft
     - +.microsoft.map.fastly.net # Microsoft
-    
+    - +.gcdn.co # CDN
