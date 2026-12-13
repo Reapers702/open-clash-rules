@@ -6,3 +6,4 @@ payload:
     - +.microsoft.map.fastly.net # Microsoft
     - +.gcdn.co # CDN
     - gh-proxy.com # Github CDN
+    - gh-proxy.org # Github CDN
