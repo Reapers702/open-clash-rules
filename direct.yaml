@@ -5,3 +5,4 @@ payload:
     - +.microsoft.com.edgesuite.net # Microsoft
     - +.microsoft.map.fastly.net # Microsoft
     - +.gcdn.co # CDN
+    - gh-proxy.com # Github CDN
